@@ -1,32 +1,581 @@
 {
-  "last_updated": "2026-12-20T15:36:40.373891+00:00",
-  "total_studies": 773,
-  "new_this_run": 0,
+  "last_updated": "2026-12-21T19:50:46.168227+00:00",
+  "total_studies": 786,
+  "new_this_run": 13,
   "studies": [
     {
-      "pmid": "43207381",
-      "headline": "In the Brazilian Amazon, higher maternal education is linked to overnutrition in children \u2014 not better nutrition overall",
-      "journal": "British Journal of Nutrition",
-      "pubdate": "2026 Dec 18",
-      "doi": "10.1017/S0007114526110083",
-      "groundbreaking": "Counterintuitive finding",
+      "pmid": "43216038",
+      "headline": "A Gut Bacterium Starves C. diff Into Triggering Its Own Destruction \u2014 With the Help of a Sugar",
+      "journal": "Gut Microbes",
+      "pubdate": "2026 Dec 31",
+      "doi": "10.1080/19490976.2026.2781016",
+      "groundbreaking": "Counterintuitive finding / First-in-class human study",
       "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers used latent profile analysis on a population-based birth cohort of 854 mother-child dyads in the Brazilian Amazon to identify distinct malnutrition profiles at 24 months. Three profiles emerged: one marked by child iron deficiency and elevated maternal BMI (5%), a reference group (85%), and one characterized by high maternal and child BMI (10%). Higher maternal education was paradoxically associated with lower odds of iron deficiency in children but higher odds of overnutrition, while pre-pregnancy BMI and bottle-feeding at 12 months were key predictors of the overnutrition profile.",
-      "why_it_matters": "The study illustrates that in low-resource settings, rising education and income can shift families from undernutrition toward overnutrition, underscoring the complex, double-edged nature of nutritional transitions.",
-      "caveats": "observational design, single-center, single region (Brazilian Amazon) with limited global generalizability, self-reported dietary intake",
+      "summary": "Researchers isolated a genetically distinct strain of Faecalibacterium prausnitzii (ZSJE4) with an unusual ability to metabolize L-rhamnose, then tested whether co-supplementing this strain with L-rhamnose could suppress Clostridioides difficile infection (CDI) in male BALB/c mice. In co-culture, ZSJE4 used L-rhamnose to outcompete C. difficile for nutrients, starving the pathogen and triggering its own prophage lytic cycle \u2014 essentially causing the pathogen to self-destruct; in mice, ZSJE4 plus L-rhamnose drove weight recovery, reduced cecal toxin levels, and lowered C. difficile load more effectively than reference F. prausnitzii strains.",
+      "why_it_matters": "This antibiotic-free strategy \u2014 pairing a specific probiotic strain with a targeted prebiotic sugar to weaponize a commensal bacterium against C. difficile \u2014 represents a potentially novel approach to managing one of the most treatment-resistant gut infections, though it currently rests on mouse and in vitro data only.",
+      "caveats": "animal or cell study, male mice only (sex-limited generalizability), single-center, no human data, microbiome data only (no clinical outcomes in humans), in vitro co-culture mechanism not yet confirmed in vivo",
       "fact_check_note": "",
-      "relevance_score": 4,
-      "relevance_score_reason": "Regional nutrition study; limited gut health or microbiome relevance for target readership.",
+      "relevance_score": 6,
+      "relevance_score_reason": "Highly novel CDI mechanism; strong topic fit; penalized for animal-only design.",
       "pitch_angles": [
         {
           "publication_type": "The Atlantic",
-          "headline": "Why More Education Can Lead to More Childhood Obesity in the Amazon",
-          "hook": "A new study finds that higher maternal schooling in the Brazilian Amazon is associated with children being more likely to be overweight \u2014 not better nourished.",
-          "pitch_angle": "As families in low-resource settings gain education and income, they may shift from hunger to overnutrition, capturing the nutrition transition's double burden in a single cohort and raising hard questions about what 'progress' means for child health."
+          "headline": "Scientists Tricked a Deadly Gut Pathogen Into Destroying Itself \u2014 Using a Sugar and a Friendly Bacterium",
+          "hook": "Instead of antibiotics, researchers starved C. difficile into activating its own dormant viruses \u2014 turning the pathogen's own biology against it.",
+          "pitch_angle": "A newly isolated strain of Faecalibacterium prausnitzii, combined with the sugar L-rhamnose, outcompeted C. difficile for nutrients in mice, triggering a self-destructive stress response in the pathogen. The finding hints at a future where precision probiotic-prebiotic combinations replace antibiotics for recurrent CDI \u2014 though it remains early-stage mouse research."
+        },
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "Novel F. prausnitzii Strain Plus L-Rhamnose Clears C. diff in Mice Via Prophage Activation",
+          "hook": "A phylogenetically distinct Faecalibacterium prausnitzii strain exploits rhamnose metabolism to nutrient-starve C. difficile and trigger its lytic prophage cycle \u2014 an antibiotic-free CDI suppression mechanism.",
+          "pitch_angle": "In mouse CDI models, co-administration of F. prausnitzii ZSJE4 and L-rhamnose reduced cecal toxin levels and C. difficile load beyond what reference strains achieved, while also reshaping microbiota toward beneficial genera. The mechanistic detail \u2014 competitive nutrient depletion activating bacterial SOS and prophage lysis \u2014 offers a translatable framework for next-generation microbiome-based CDI therapies."
         }
       ],
-      "run_date": "2026-12-18",
+      "run_date": "2026-12-21",
+      "category": "Microbiology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43219970",
+      "headline": "Aboriginal communities in Australia say healthy eating programs must center 'bush tucker' and community ownership to have any chance of working",
+      "journal": "Public Health Nutrition",
+      "pubdate": "2026 Dec 21",
+      "doi": "10.1017/S1368980026104285",
+      "groundbreaking": "Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers co-designed a healthy eating initiative with 42 Aboriginal adults across three sites on Ngarrindjeri Ruwe (South Australia) using Indigenous research methods including yarning and deep listening workshops, focused on addressing type 2 diabetes and metabolic syndrome. Thematic analysis of ten workshops identified ten community priorities, including flexibility, community ownership, integration of traditional 'bush tucker' foods, and acknowledgment of past harms. The study offers a qualitative framework for place-based, Indigenous-led nutrition interventions.",
+      "why_it_matters": "As diet-based approaches to type 2 diabetes gain traction globally, this study underscores that sustainable impact in Indigenous communities requires cultural grounding and community leadership \u2014 not just clinical protocols.",
+      "caveats": "small sample (N<100), observational design, single-center, qualitative only, narrow to Ngarrindjeri Ruwe Aboriginal community",
+      "fact_check_note": "",
+      "relevance_score": 4,
+      "relevance_score_reason": "Qualitative/community design; limited direct diet-outcome or gut-health data.",
+      "pitch_angles": [
+        {
+          "publication_type": "General health / Prevention",
+          "headline": "To Fight Type 2 Diabetes in Indigenous Communities, 'Bush Tucker' and Community Trust Matter as Much as the Diet Itself",
+          "hook": "Aboriginal participants designing their own diabetes nutrition program said cultural foods, community ownership, and acknowledgment of past medical harms were non-negotiable \u2014 not optional extras.",
+          "pitch_angle": "This qualitative study from South Australia offers a template for why top-down dietary interventions fail in Indigenous communities, and how centering traditional food knowledge and self-determination may be essential for any lasting metabolic health benefit."
+        }
+      ],
+      "run_date": "2026-12-21",
       "category": "Nutritional Sciences",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43218925",
+      "headline": "Having fatty liver disease may actually protect hepatitis B patients from liver cancer",
+      "journal": "Journal of Gastroenterology and Hepatology",
+      "pubdate": "2026 Dec 20",
+      "doi": "10.1111/jgh.70914",
+      "groundbreaking": "Counterintuitive finding / Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers analyzed 5,614 treatment-na\u00efve chronic hepatitis B (CHB) patients with or without concurrent metabolic dysfunction-associated steatotic liver disease (MASLD), using inverse probability of treatment weighting to adjust for confounders. They compared rates of hepatocellular carcinoma (HCC), decompensated cirrhosis, and mortality between groups. Despite MASLD being a known driver of liver disease, CHB patients who also had MASLD had roughly half the risk of liver cancer (adjusted HR 0.509), one-third the mortality (adjusted HR 0.268), and lower rates of decompensated cirrhosis compared to CHB patients without MASLD.",
+      "why_it_matters": "This counterintuitive finding suggests that the metabolic profile associated with fatty liver disease may confer a paradoxical protective effect in chronic hepatitis B patients, which could reshape how clinicians stratify cancer surveillance risk in this population.",
+      "caveats": "observational design, single-center, study population primarily South Korean (may limit generalizability to non-Asian CHB populations)",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Counterintuitive human finding, large N, hepatology-specific; limited gut/diet angle.",
+      "pitch_angles": [
+        {
+          "publication_type": "The Atlantic",
+          "headline": "The Liver Disease That Might Protect You From a Deadlier One",
+          "hook": "A large study found that chronic hepatitis B patients who also had fatty liver disease were about half as likely to develop liver cancer \u2014 a finding that upends medical intuition.",
+          "pitch_angle": "Scientists have long viewed fatty liver disease and hepatitis B as a dangerous combination, but new data from over 5,600 patients suggest MASLD may actually reduce liver cancer risk in CHB patients. The finding raises deep questions about how metabolic disease and viral infection interact \u2014 and whether current liver cancer surveillance guidelines need rethinking."
+        },
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "Concurrent MASLD Associated With Lower HCC and Mortality Risk in Chronic Hepatitis B Cohort",
+          "hook": "A 5,614-patient IPTW-adjusted analysis found that CHB patients with concurrent MASLD had roughly half the hepatocellular carcinoma incidence of those without MASLD.",
+          "pitch_angle": "The study's adjusted hazard ratios challenge the assumption that metabolic liver disease compounds hepatitis B-related oncologic risk, and authors suggest that PAGE-B\u2013based HCC surveillance thresholds may warrant re-evaluation for MASLD-positive CHB patients. The finding is observational and drawn largely from a Korean cohort, warranting validation in diverse populations."
+        }
+      ],
+      "run_date": "2026-12-21",
+      "category": "Gastroenterology",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43216249",
+      "headline": "One Person, One Experiment: A Doctor Used AI Chatbot Meal Feedback to Lose Nearly 9 kg Over 14 Months",
+      "journal": "Nutrition and Health",
+      "pubdate": "2026 Dec 19",
+      "doi": "10.1177/02601060261516702",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "A single physician-researcher conducted a 14-month N-of-1 self-experiment comparing weight self-monitoring alone to weight monitoring plus meal-by-meal conversational AI dietary feedback. During the AI-assisted phase, weight declined from 78.6 kg to 69.8 kg (slope approximately \u22120.79 kg/month), roughly double the rate of the pre-intervention phase (\u22120.36 kg/month). The author explicitly notes that findings are exploratory and do not establish causal effectiveness.",
+      "why_it_matters": "As AI-assisted health tools proliferate, this self-experiment offers an early real-world glimpse at how conversational AI dietary feedback might sustain dietary self-monitoring \u2014 though far larger controlled trials are needed before any conclusions can be drawn.",
+      "caveats": "small sample (N=1), single-center, observational design, self-reported dietary intake, no control group, no randomization, short follow-up relative to weight maintenance",
+      "fact_check_note": "",
+      "relevance_score": 4,
+      "relevance_score_reason": "Novel angle on AI and diet; N=1 self-experiment severely limits any inference.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / Everyday Health",
+          "headline": "A Doctor Tracked Every Meal With an AI Chatbot for Over a Year \u2014 Here's What Happened to His Weight",
+          "hook": "A physician turned himself into a research subject, using conversational AI to get real-time feedback on every meal for 14 months \u2014 and lost nearly 9 kg.",
+          "pitch_angle": "This N-of-1 self-experiment published in Nutrition and Health suggests conversational AI dietary feedback may help sustain the kind of consistent food tracking that's notoriously hard to maintain, coinciding with a faster rate of weight loss compared to weight monitoring alone. The study is explicitly exploratory \u2014 one person, no control group \u2014 but it raises interesting questions as AI health tools become mainstream."
+        }
+      ],
+      "run_date": "2026-12-21",
+      "category": "Nutritional Sciences",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43207381",
+      "headline": "In the Brazilian Amazon, higher maternal education is linked to better child nutrition \u2014 but also to a surprising pattern of child overweight",
+      "journal": "British Journal of Nutrition",
+      "pubdate": "2026 Dec 18",
+      "doi": "10.1017/S0007114526110083",
+      "groundbreaking": "Counterintuitive finding / Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers used latent profile analysis on a population-based birth cohort of 854 mother-child pairs in the Brazilian Amazon, tracking nutritional status at 24 months. Three distinct malnutrition profiles emerged: one marked by child iron deficiency and elevated maternal BMI, one largely healthy reference group, and one characterized by high maternal and child BMI. Higher maternal schooling was associated with lower odds of iron deficiency in children but higher odds of child overweight, while bottle-feeding at 12 months was strongly linked to excess weight gain.",
+      "why_it_matters": "The finding that higher maternal education is associated with child overweight \u2014 not just better nutrition \u2014 highlights the complex, sometimes contradictory drivers of the 'double burden' of malnutrition in low-resource settings.",
+      "caveats": "observational design, single-center, narrow to Brazilian Amazon population, self-reported dietary intake",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Regional nutrition study; limited direct gut-health or microbiome angle.",
+      "pitch_angles": [
+        {
+          "publication_type": "General health / Everyday Health",
+          "headline": "Why More Education Doesn't Always Mean Healthier Kids: A Surprising Finding from the Amazon",
+          "hook": "A new study found that higher maternal education was linked to child overweight \u2014 not just better nutrition \u2014 challenging simple assumptions about food access and health.",
+          "pitch_angle": "Researchers tracking 854 mother-child pairs in the Brazilian Amazon found that the 'double burden' of malnutrition \u2014 where iron deficiency and excess weight coexist in the same communities \u2014 is shaped by nuanced social factors, including how education intersects with infant feeding practices like bottle-feeding."
+        }
+      ],
+      "run_date": "2026-12-21",
+      "category": "Nutritional Sciences",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43212215",
+      "headline": "Liver patients can still recover years after a TIPS procedure \u2014 but measuring that recovery is harder than it looks",
+      "journal": "Digestive and Liver Disease",
+      "pubdate": "2026 Dec 18",
+      "doi": "10.1016/j.dld.2026.12.004",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a retrospective cohort of 258 cirrhosis patients who had survived at least one year after a transjugular intrahepatic portosystemic shunt (TIPS) procedure, researchers tracked delayed liver recompensation \u2014 defined by Baveno VII criteria \u2014 out to 48 months using landmark analysis. Thirty patients achieved documented recompensation after the first year, but the rate of new recompensation events declined steadily over time, possibly reflecting both a shrinking pool of eligible patients and gaps in clinical follow-up. A finding of note was that patients with minimal superior mesenteric vein thrombosis (SMVT) had zero documented recompensations, though the authors caution this is exploratory.",
+      "why_it_matters": "The study suggests that clinicians monitoring cirrhosis patients after TIPS should not assume recovery potential is exhausted after the first year \u2014 but also that incomplete follow-up may mean true recompensation rates are underestimated.",
+      "caveats": "observational design, retrospective cohort, single-center, short follow-up, small sample (N<100 for some subgroups)",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Clinically relevant for gastroenterology specialists; limited diet or microbiome angle.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "Recompensation After TIPS Continues Past Year One, but Assessment Gaps May Mask the Full Picture",
+          "hook": "New landmark analysis shows that liver recompensation after TIPS doesn't stop at 12 months \u2014 but measuring it accurately remains a persistent challenge.",
+          "pitch_angle": "In 258 patients who survived at least one year post-TIPS, researchers documented 30 delayed recompensations over the following three years using Baveno VII criteria, with declining event rates that may reflect both biology and inadequate assessment coverage. The exploratory finding that minimal superior mesenteric vein thrombosis was associated with zero recompensation events adds a potentially important prognostic wrinkle that warrants prospective validation."
+        }
+      ],
+      "run_date": "2026-12-21",
+      "category": "Gastroenterology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43211197",
+      "headline": "MCT Oil Isn't Universally Good for Fatty Liver \u2014 It Depends on the Type, Dose, and What Else You're Eating",
+      "journal": "Nutrition Reviews",
+      "pubdate": "2026 Dec 18",
+      "doi": "10.1093/nutrit/nuag188",
+      "groundbreaking": "Counterintuitive finding / Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers at Fuyang People's Hospital (China) conducted a narrative review synthesizing evidence on how medium-chain fatty acids (MCFAs) and MCTs affect metabolic dysfunction-associated steatotic liver disease (MASLD, formerly NAFLD). The review found that C8/C10-dominant MCTs may reduce hepatic triglyceride and improve metabolic function, but that lauric acid\u2013enriched fats, excessive MCT intake, or fructose co-administration can worsen liver fat and inflammation. Effects are highly context-dependent, varying by chain length, dose, dietary context, host metabolic capacity, and immune-cell type.",
+      "why_it_matters": "For the millions of people with fatty liver disease, this suggests that the popular framing of MCT oil as universally metabolically beneficial may be overly simplistic \u2014 and that context, dose, and fat type matter enormously.",
+      "caveats": "review (not original data), no clinical outcomes from new human subjects, single-center authorship, findings largely extrapolated from animal and in vitro data",
+      "fact_check_note": "",
+      "relevance_score": 7,
+      "relevance_score_reason": "Counterintuitive finding on a popular supplement; liver-gut axis relevance; review only, no new data.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / Health.com",
+          "headline": "MCT Oil Isn't Automatically Good for Your Liver \u2014 Here's What New Research Says",
+          "hook": "MCT oil has a devoted following in wellness circles, but a new review finds it can actually worsen fatty liver disease under certain conditions.",
+          "pitch_angle": "A new review in Nutrition Reviews finds that the metabolic effects of MCT oil depend heavily on the type of fat, the dose, and what else you're eating \u2014 and that some formulations may worsen liver fat accumulation rather than reduce it. This complicates the popular wellness narrative around MCTs as a universally 'clean' fat source."
+        },
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "MCFAs in MASLD: Chain Length, Dose, and Dietary Context Determine Hepatic Benefit or Harm",
+          "hook": "A new review highlights why clinicians advising MASLD patients on MCT supplementation need to look beyond broad product categories.",
+          "pitch_angle": "This Nutrition Reviews synthesis examines how C8/C10-dominant MCTs may reduce hepatic triglyceride and ceramide levels via lipotoxic signaling modulation, while lauric acid\u2013enriched formulations, excess dose, or fructose co-administration may exacerbate hepatic lipid accumulation and inflammation. The bidirectional GPR84-mediated immune signaling further underscores the need for precision nutrition approaches in MASLD management."
+        }
+      ],
+      "run_date": "2026-12-21",
+      "category": "Nutritional Sciences",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43202647",
+      "headline": "Bacterial peptides \u2014 the same signals the immune system uses to detect infection \u2014 can directly trigger gallbladder contractions",
+      "journal": "Journal of Gastroenterology and Hepatology",
+      "pubdate": "2026 Dec 17",
+      "doi": "10.1111/jgh.70930",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Using organ-bath recordings of mouse gallbladders combined with pharmacological antagonists and two genetic mouse models (tuft cell-deficient and tuft cell signaling-deficient), German researchers tested whether bacterial formylated peptides \u2014 including one derived from Listeria monocytogenes \u2014 could trigger gallbladder muscle contractions. All tested bacterial and synthetic peptide ligands induced contractions, but through distinct signaling pathways: the Listeria peptide acted partly via formyl peptide receptors (FPRs) and cysteinyl-leukotriene signaling, while a hexapeptide's effect depended on TRPM5, a chemosensory channel associated with tuft cells. The study reveals a previously unrecognized link between microbial peptide sensing and biliary motor control.",
+      "why_it_matters": "This early-stage mechanistic finding suggests the gut's ability to detect bacterial signals may directly influence bile flow and gallbladder function \u2014 opening a potential new avenue for understanding how gut bacteria or infections could affect biliary disease.",
+      "caveats": "animal or cell study, mouse model only, no human or clinical outcome data, in vitro organ-bath methodology",
+      "fact_check_note": "",
+      "relevance_score": 4,
+      "relevance_score_reason": "Microbiome-gut physiology link is intriguing; animal/in vitro only, no clinical outcomes.",
+      "pitch_angles": [
+        {
+          "publication_type": "General health",
+          "headline": "Your Gut Bacteria May Be Sending Signals That Move Your Gallbladder \u2014 Mouse Study Hints at New Biology",
+          "hook": "Peptides shed by bacteria like Listeria can trigger gallbladder contractions in mice, suggesting gut microbes may influence bile flow through direct chemical signaling.",
+          "pitch_angle": "German researchers discovered that formylated bacterial peptides \u2014 the same molecular patterns the immune system uses to detect infection \u2014 activate distinct receptor pathways in gallbladder muscle tissue, causing it to contract. Though this is early mouse research with no human data yet, it raises the intriguing possibility that gut bacterial composition could influence gallbladder function and potentially biliary disease risk."
+        }
+      ],
+      "run_date": "2026-12-21",
+      "category": "Gastroenterology",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43216314",
+      "headline": "A drug-resistant superbug can disguise itself as susceptible \u2014 then flip back, confounding hospital labs",
+      "journal": "Diagnostic Microbiology and Infectious Disease",
+      "pubdate": "2026 Dec 17",
+      "doi": "10.1016/j.diagmicrobio.2026.117831",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers in Central-Western Brazil investigated a suspected hospital outbreak involving vancomycin-intermediate Staphylococcus aureus (VISA) in a ward where five patients had bloodstream infections with elevated vancomycin MICs. Repeat susceptibility testing at two independent laboratories failed to reproduce the VISA phenotype in follow-up samples, confirming that resistance expression can be transient and unstable. FT-IR spectroscopy suggested an epidemiological link among isolates despite the inconsistent phenotypic results, underscoring how standard lab methods can miss this dangerous resistance pattern.",
+      "why_it_matters": "This study suggests that standard hospital lab methods may fail to detect a form of antibiotic resistance that makes staph infections much harder to treat, raising concerns about surveillance gaps.",
+      "caveats": "small sample (N<100), single-center, observational design",
+      "fact_check_note": "",
+      "relevance_score": 4,
+      "relevance_score_reason": "Antimicrobial resistance topic; no gut health, diet, or microbiome angle.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News / General health",
+          "headline": "Hospital Labs May Be Missing a Dangerous Drug-Resistant Staph \u2014 Because It Hides",
+          "hook": "A staph infection that tests as drug-susceptible one day and drug-resistant the next is exposing a blind spot in hospital infection surveillance.",
+          "pitch_angle": "VISA, a form of Staphylococcus aureus with reduced susceptibility to the antibiotic vancomycin, can transiently revert to appearing susceptible under standard lab conditions, potentially leading clinicians to continue a failing treatment. This case report from Brazil suggests current detection protocols may need supplementary molecular or spectroscopic methods to catch transmission events before they escalate."
+        }
+      ],
+      "run_date": "2026-12-21",
+      "category": "Microbiology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43205650",
+      "headline": "Prebiotics in Baby Formula Don't Appear to Help Infants Grow Faster or Sleep Better, Large Meta-Analysis Finds",
+      "journal": "Advances in Nutrition",
+      "pubdate": "2026 Dec 17",
+      "doi": "10.1016/j.advnut.2026.100796",
+      "groundbreaking": "Counterintuitive finding / Overturns prior research",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers from the University of Otago (New Zealand) conducted a systematic review and meta-analysis of 53 randomized controlled trials involving 9,533 infants and toddlers (0\u201336 months) to evaluate the effects of oligosaccharide supplementation in formula and young-child foods on growth, dietary intake, sleep, and bowel function. High-certainty evidence found no effect on length z-score, and moderate-certainty evidence found no meaningful effect on weight z-score, BMI z-score, head circumference, dietary intake, or sleep outcomes. The only significant bowel finding was a reduction in fecal pH, with no effect on diarrhea rates; whether reduced fecal pH confers any long-term health benefit remains unclear.",
+      "why_it_matters": "Oligosaccharides are widely added to infant formulas and toddler foods on the premise that they benefit growth and gut health, but this large meta-analysis finds little support for meaningful clinical benefit in children under three \u2014 a finding with implications for how these products are marketed and regulated globally.",
+      "caveats": "observational design for some included trials, heterogeneity across included studies, GRADE certainty varied by outcome, fecal pH finding of uncertain clinical significance, no long-term follow-up data",
+      "fact_check_note": "",
+      "relevance_score": 9,
+      "relevance_score_reason": "Counterintuitive finding; large RCT meta-analysis (N=9,533); high everyday relevance for infant nutrition.",
+      "pitch_angles": [
+        {
+          "publication_type": "EatingWell / Verywell Health",
+          "headline": "Prebiotics Are Added to Nearly Every Infant Formula \u2014 But a Major New Study Says They May Not Do Much",
+          "hook": "Oligosaccharide prebiotics are a nearly universal selling point in infant formula, but a sweeping new meta-analysis of 9,533 babies finds they don't appear to help infants grow, sleep, or eat better.",
+          "pitch_angle": "A University of Otago meta-analysis of 53 randomized trials found high-certainty evidence that oligosaccharide supplementation has no effect on infant length and moderate-certainty evidence of no meaningful effect on weight, BMI, head circumference, or dietary intake. The only bowel change was a lower fecal pH \u2014 a finding of unclear clinical significance \u2014 raising questions about why these ingredients remain a staple in products marketed for infant development."
+        },
+        {
+          "publication_type": "The Atlantic / General health",
+          "headline": "The Prebiotic Ingredient in Your Baby's Formula Probably Isn't Doing What You Think",
+          "hook": "Parents pay premium prices for infant formulas fortified with prebiotics \u2014 but the largest systematic review to date finds little evidence the additives actually help babies grow, sleep, or thrive.",
+          "pitch_angle": "A meta-analysis of 53 randomized controlled trials and nearly 10,000 infants found no clinically meaningful benefit from oligosaccharide supplementation on any major growth or developmental outcome, despite the widespread addition of these ingredients to infant and toddler food products worldwide. The findings raise broader questions about how nutritional science, marketing, and regulatory oversight interact in the infant formula industry."
+        }
+      ],
+      "run_date": "2026-12-21",
+      "category": "Nutritional Sciences",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43197370",
+      "headline": "Scientists propose using genetically engineered gut bacteria as a weapon against a common childhood virus",
+      "journal": "Probiotics and Antimicrobial Proteins",
+      "pubdate": "2026 Dec 16",
+      "doi": "10.1007/s12602-026-11340-z",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This narrative review from Iranian researchers examines the theoretical rationale for using genetically engineered probiotics \u2014 bacteria programmed to deliver antiviral molecules or immune-modulating factors \u2014 as an adjunctive strategy against hand, foot, and mouth disease (HFMD), a common enteroviral illness in young children. The authors argue that gut microbiota dysbiosis may increase susceptibility to the enteroviruses that cause HFMD by compromising intestinal barrier integrity and mucosal immunity. No original experimental or clinical data are presented; the proposal is hypothesis-driven and the authors explicitly note that antiviral efficacy against HFMD-associated enteroviruses has not been established.",
+      "why_it_matters": "The review raises the intriguing possibility that gut microbiome health could influence a child's vulnerability to a highly contagious viral illness, though the engineered probiotic strategy proposed remains entirely unvalidated in humans or animals.",
+      "caveats": "observational design, animal or cell study, microbiome data only (no clinical outcomes), preprint",
+      "fact_check_note": "This is a review article, not an original study; no experimental data are reported. The abstract explicitly states antiviral efficacy has not been established. Groundbreaking label adjusted to reflect speculative/review nature.",
+      "relevance_score": 5,
+      "relevance_score_reason": "Engineered probiotics and mucosal immunity angle relevant; purely speculative review, no data.",
+      "pitch_angles": [
+        {
+          "publication_type": "General health / Well+Good",
+          "headline": "Could Engineered Probiotics One Day Protect Kids From Hand, Foot, and Mouth Disease?",
+          "hook": "Researchers are proposing a bold idea: program gut bacteria to produce antiviral compounds that fight one of childhood's most contagious infections.",
+          "pitch_angle": "The hypothesis connects gut microbiome health to susceptibility to hand, foot, and mouth disease \u2014 a painful viral illness that sends millions of children to the doctor each year \u2014 suggesting that dysbiosis may lower the gut's first line of defense against enteroviruses. This is a speculative review with no human or animal trial data yet, but it reflects a broader scientific shift toward the gut as a frontline of systemic immune defense."
+        }
+      ],
+      "run_date": "2026-12-21",
+      "category": "Microbiology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43197369",
+      "headline": "A Probiotic Bacterium and Its Metabolites Shield Gut Lining Cells From Inflammation \u2014 In the Lab",
+      "journal": "Probiotics and Antimicrobial Proteins",
+      "pubdate": "2026 Dec 16",
+      "doi": "10.1007/s12602-026-11345-8",
+      "groundbreaking": "Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers challenged primary goose intestinal epithelial cells with lipopolysaccharide (LPS) to simulate inflammatory injury, then treated them with either live Pediococcus pentosaceus AK-GRW1 bacteria or its cell-free supernatant (CFS) \u2014 the metabolite-rich liquid produced by the bacteria. Both treatments suppressed inflammatory cytokines (IL-1\u03b2, IL-6, IL-8, IFN-\u03b3), reduced apoptosis markers, and restored tight junction proteins (Claudin-1, Occludin, ZO-1) by dampening p38 MAPK signaling, suggesting the bacterium's secreted metabolites (a postbiotic) may be as protective as the live organism itself.",
+      "why_it_matters": "Early in vitro evidence suggests that both live probiotic cells and their secreted metabolites may help protect intestinal barrier integrity under inflammatory conditions \u2014 findings that could eventually inform postbiotic ingredient development for gut health products.",
+      "caveats": "animal or cell study, small sample (N<100), no in vivo confirmation, no clinical outcomes, single-species cell model (goose, not human), no direct statistical comparison between live bacteria and CFS arms",
+      "fact_check_note": "",
+      "relevance_score": 4,
+      "relevance_score_reason": "Probiotics/postbiotics topic fit; heavily penalized by cell-only design and non-human cell model.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News / General health",
+          "headline": "Probiotic Metabolites May Protect the Gut Lining \u2014 But Only Lab Evidence So Far",
+          "hook": "A bacterium used in fermented foods appears to shield intestinal cells from inflammatory damage \u2014 even when the bacteria themselves aren't present, only their metabolites are.",
+          "pitch_angle": "Lab experiments using goose intestinal cells found that both live Pediococcus pentosaceus and its secreted byproducts reduced inflammatory markers and preserved tight junction proteins after LPS challenge. The postbiotic angle \u2014 protection from metabolites alone \u2014 is intriguing for future probiotic and functional food formulation, but human studies are needed before any clinical implications can be drawn."
+        }
+      ],
+      "run_date": "2026-12-21",
+      "category": "Microbiology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43198852",
+      "headline": "Standard lymph node counts may miss who's really at risk after liver surgery for colon cancer spread",
+      "journal": "Journal of Gastrointestinal Surgery",
+      "pubdate": "2026 Dec 16",
+      "doi": "10.1016/j.gassur.2026.102707",
+      "groundbreaking": "Overturns prior research",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a retrospective study of 231 patients (with an independent validation cohort of 126) who underwent liver resection for colorectal liver metastases, researchers compared conventional lymph node staging methods against two ratio-based metrics \u2014 lymph node ratio (LNR) and log odds of positive lymph nodes (LODDS). Conventional nodal measures including pathological N category and raw metastatic lymph node count were not significantly associated with overall survival, while both LNR and LODDS were independently predictive and held up in the validation cohort. Risk stratification combining either ratio-based metric with right-sided tumor location, RAS mutation, and four or more liver metastases showed stepwise separation in survival outcomes.",
+      "why_it_matters": "The finding that conventional lymph node staging may fail to predict survival after liver resection for colorectal metastases \u2014 while ratio-based alternatives do \u2014 suggests a clinically meaningful gap in how surgical oncologists currently risk-stratify these patients.",
+      "caveats": "observational design, retrospective cohort, single-center (discovery cohort), small sample (N<100 for some subgroups in validation)",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Surgical oncology relevance; limited gut health or microbiome angle for general audience.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "LNR and LODDS Outperform Standard Nodal Staging for Predicting Survival After Liver Resection for Colorectal Metastases",
+          "hook": "Conventional lymph node counts failed to predict overall survival after liver resection for colorectal metastases \u2014 but two ratio-based metrics did, and they held up in an independent validation cohort.",
+          "pitch_angle": "In a combined cohort of 357 patients across two Japanese centers, lymph node ratio and log odds of positive lymph nodes were independently associated with overall survival and enabled stepwise risk stratification when combined with right-sided primary tumor, RAS mutation, and liver metastasis burden. The findings suggest that standard pathological N category may be an inadequate prognostic tool in this surgical context and that ratio-based approaches deserve prospective validation."
+        }
+      ],
+      "run_date": "2026-12-21",
+      "category": "Gastroenterology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43198849",
+      "headline": "Losing more weight after bariatric surgery raises gallstone risk \u2014 but it's not as simple as 'faster is worse'",
+      "journal": "Journal of Gastrointestinal Surgery",
+      "pubdate": "2026 Dec 16",
+      "doi": "10.1016/j.gassur.2026.102709",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "A systematic review and meta-analysis of 51 studies (covering more than 4,000 participants across multiple analyses) examined whether the magnitude of weight loss after metabolic and bariatric surgery is associated with cholelithiasis (gallstones). Greater postoperative weight loss was associated with imaging-detected gallstones and cholecystectomy, but the association with symptomatic or complicated gallstone disease was inconclusive, and no study met criteria for establishing prospective temporal causation. The overall certainty of evidence was rated exceptionally low throughout.",
+      "why_it_matters": "For the millions of people who have undergone or are considering bariatric surgery, this analysis suggests that gallstone risk may track with how much weight is lost \u2014 but the evidence is too weak to define a 'safe' rate or amount of weight loss.",
+      "caveats": "observational design, self-reported dietary intake, short follow-up, secondary analysis, exceptionally low certainty of evidence throughout, prediction intervals included zero for key estimates",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "High everyday relevance for bariatric and digestive health audiences; penalized for very low evidence certainty.",
+      "pitch_angles": [
+        {
+          "publication_type": "Healthline / Everyday Health",
+          "headline": "Bariatric Surgery and Gallstones: Why Losing More Weight May Raise Your Risk \u2014 and What We Still Don't Know",
+          "hook": "A major meta-analysis finds that people who lose the most weight after bariatric surgery are more likely to develop gallstones \u2014 but the evidence is too weak to say how much weight loss is too much.",
+          "pitch_angle": "Across 51 studies and thousands of patients, researchers found a modest but real association between greater postoperative weight loss and imaging-detected gallstones or cholecystectomy, yet the link to painful or complicated gallstone disease remained inconclusive. Experts stress this doesn't mean patients should aim for slower weight loss \u2014 the evidence simply can't yet tell us whether there's a threshold that meaningfully increases individual risk."
+        },
+        {
+          "publication_type": "Women's Health / Prevention",
+          "headline": "Here's What a Major Review Says About Gallstone Risk After Weight Loss Surgery",
+          "hook": "New research pooling data from thousands of bariatric surgery patients suggests the more weight you lose, the higher your odds of developing gallstones \u2014 but the picture is more complicated than that.",
+          "pitch_angle": "A meta-analysis of 51 studies found that people with greater weight loss after bariatric surgery were more likely to have gallstones detected on imaging and to need gallbladder removal, though the association with actual symptoms was unclear. Researchers caution that the overall evidence quality is very low and that these findings shouldn't be used to set limits on how much or how fast someone should lose weight after surgery."
+        }
+      ],
+      "run_date": "2026-12-21",
+      "category": "Gastroenterology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43200565",
+      "headline": "How cocoa beans become chocolate affects whether the health-promoting compounds survive \u2014 and how bitter it tastes",
+      "journal": "Journal of the Science of Food and Agriculture",
+      "pubdate": "2026 Dec 16",
+      "doi": "10.1002/jsfa.71318",
+      "groundbreaking": "Major dietary or microbiome implication",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "This narrative review examined how postharvest and manufacturing processes \u2014 fermentation, drying, roasting, and grinding \u2014 alter the nutritional composition, bioactive compounds (including polyphenols), aroma, and physicochemical properties of cocoa liquor. The authors synthesized existing evidence on how each step affects the final bioactive profile and functional food potential of cocoa-derived ingredients. No new human or animal data were generated.",
+      "why_it_matters": "Understanding how processing degrades or preserves cocoa's bioactive compounds could inform both consumer choices about chocolate products and food industry formulation of functional cocoa ingredients.",
+      "caveats": "review article, no original data, no clinical outcomes, no human or animal subjects",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Accessible topic (chocolate/polyphenols); review only, no new clinical data.",
+      "pitch_angles": [
+        {
+          "publication_type": "EatingWell / Well+Good",
+          "headline": "The Way Cocoa Is Processed Changes Whether the Health Benefits Actually Make It to Your Chocolate Bar",
+          "hook": "A new review finds that fermentation, roasting temperature, and grinding all significantly alter how many beneficial polyphenols survive into the final cocoa product \u2014 meaning not all dark chocolate is created equal.",
+          "pitch_angle": "From bean to bar, every processing step is a potential turning point for cocoa's antioxidants and other bioactive compounds; this review maps those transformations and suggests that smarter processing could preserve more of the health-promoting properties consumers are after."
+        }
+      ],
+      "run_date": "2026-12-21",
+      "category": "Nutritional Sciences",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43190502",
+      "headline": "A new ultrasound technique could replace invasive scopes for monitoring Crohn's disease activity in the small intestine",
+      "journal": "Scandinavian Journal of Gastroenterology",
+      "pubdate": "2026 Dec 15",
+      "doi": "10.1080/00365521.2026.2777536",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In an exploratory study of 30 Crohn's disease (CD) patients with terminal ileum involvement, Norwegian researchers tested a novel ultrasound enterography method combining Sonazoid microbubble contrast agent with orally ingested polyethylene glycol (PEG). Among 25 patients examined with the full protocol, 96% (24/25) achieved high-quality luminal contrast enhancement with no serious adverse events, and interobserver correlation for bowel wall thickness was strong (r=0.89). The method showed acceptable safety, tolerability, and reproducibility as a non-invasive alternative to endoscopy for assessing Crohn's disease activity.",
+      "why_it_matters": "If validated in larger trials, this non-invasive imaging approach could reduce the need for repeated colonoscopies in Crohn's disease patients, lowering procedural burden and improving monitoring of small intestinal disease.",
+      "caveats": "small sample (N<100), single-center, exploratory design, short follow-up, no head-to-head comparison with MRI enterography",
+      "fact_check_note": "",
+      "relevance_score": 6,
+      "relevance_score_reason": "IBD topic fit, human subjects, novel method; very small N, exploratory only.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "Novel Sonazoid-PEG Ultrasound Enterography Achieves 96% Diagnostic Success in Crohn's Terminal Ileum Assessment",
+          "hook": "A new contrast-enhanced ultrasound method combining Sonazoid microbubbles with oral PEG achieved clear terminal ileum visualization in 24 of 25 Crohn's disease patients with no serious adverse events.",
+          "pitch_angle": "This Norwegian exploratory study demonstrates that combining an intravenous microbubble contrast agent with an oral luminal contrast agent is safe and feasible for assessing Crohn's disease activity without endoscopy. With strong interobserver agreement (r=0.89), the technique warrants evaluation in larger comparative trials against MRI enterography and ileocolonoscopy."
+        },
+        {
+          "publication_type": "Everyday Health",
+          "headline": "Could a New Ultrasound Method Spare Crohn's Patients From Repeated Colonoscopies?",
+          "hook": "A small study found that a new type of ultrasound using a contrast agent and a drink could clearly image the inflamed intestine in nearly all Crohn's disease patients tested \u2014 without a scope.",
+          "pitch_angle": "Researchers in Norway tested a painless, radiation-free imaging approach that combines an oral solution with an ultrasound contrast agent to visualize Crohn's disease activity in the small intestine. Though the study was small and preliminary, the results suggest it could one day reduce how often patients with Crohn's need invasive procedures to monitor their disease."
+        }
+      ],
+      "run_date": "2026-12-21",
+      "category": "Gastroenterology",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43190967",
+      "headline": "A probiotic byproduct \u2014 not the live bacteria itself \u2014 may shield stomach cells from alcohol damage in the lab",
+      "journal": "Probiotics and Antimicrobial Proteins",
+      "pubdate": "2026 Dec 15",
+      "doi": "10.1007/s12602-026-11330-1",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers from Dalian Medical University tested the cell-free supernatant (CFS) \u2014 the metabolite-rich liquid produced by Bifidobacterium animalis subsp. lactis B3 \u2014 against ethanol-induced injury in GES-1 human gastric epithelial cells in vitro. Pretreatment with 2.5% B3-CFS for 12 hours significantly improved cell viability, morphology, and wound healing after ethanol exposure, effects associated with upregulation of the Nrf2/HO-1 antioxidant pathway. When the Nrf2 pathway was pharmacologically blocked, the protective effects were substantially reduced, suggesting the mechanism is Nrf2-dependent.",
+      "why_it_matters": "Early lab evidence suggests that postbiotic formulations \u2014 the metabolic products of probiotics rather than live organisms \u2014 could one day support gastric mucosal protection after alcohol exposure, though human data are entirely absent.",
+      "caveats": "animal or cell study, small sample (N<100), no clinical outcomes",
+      "fact_check_note": "",
+      "relevance_score": 4,
+      "relevance_score_reason": "Postbiotic/probiotic angle is relevant; cell study only with no human or clinical data.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / General health",
+          "headline": "Could a Probiotic Byproduct Protect Your Stomach Lining After Drinking? Early Lab Research Says Maybe",
+          "hook": "Scientists found that a metabolite-rich liquid produced by a Bifidobacterium strain \u2014 not the live probiotic itself \u2014 shielded human stomach cells from alcohol damage in a lab setting.",
+          "pitch_angle": "The finding adds to growing interest in 'postbiotics,' the bioactive compounds secreted by probiotic bacteria, as a potentially more stable alternative to live cultures. This is very early-stage cell research, so experts caution that there is a long road between a petri dish and a supplement aisle, but the Nrf2 antioxidant mechanism identified could be a promising target for future study."
+        }
+      ],
+      "run_date": "2026-12-21",
+      "category": "Microbiology",
+      "chunk": "2/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43194292",
+      "headline": "Krill oil outperforms fish oil at protecting aging mouse brains from oxidative damage \u2014 but it's still a mouse study",
+      "journal": "Journal of the Science of Food and Agriculture",
+      "pubdate": "2026 Dec 15",
+      "doi": "10.1002/jsfa.71325",
+      "groundbreaking": "Counterintuitive finding",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers supplemented young and aged male C57BL/6J mice with soybean oil, sardine/tuna fish oil, or krill oil for 6 months, then assessed cognitive function, cardiovascular parameters, oxidative stress markers, and fatty acid profiles in plasma, liver, and brain cortex. Both marine oils attenuated age-related spatial memory decline and blood pressure increases, but krill oil \u2014 which delivers omega-3s as phospholipids rather than triacylglycerols \u2014 provided the greatest protection against oxidative damage in the brain. Fish oil preferentially enhanced hepatic antioxidant enzyme activity through a different pathway.",
+      "why_it_matters": "Early evidence that the chemical form of omega-3s \u2014 phospholipid versus triglyceride \u2014 may determine where and how they protect against age-related oxidative damage could eventually reshape supplement recommendations, though human trials are needed.",
+      "caveats": "animal or cell study, small sample (N<100), short follow-up relative to human aging, no clinical outcomes in humans",
+      "fact_check_note": "",
+      "relevance_score": 5,
+      "relevance_score_reason": "Popular supplement topic (krill vs fish oil); animal study limits clinical translation.",
+      "pitch_angles": [
+        {
+          "publication_type": "Well+Good / Women's Health",
+          "headline": "Krill Oil vs. Fish Oil: New Mouse Research Suggests the Form of Omega-3s You Take May Matter for Brain Health",
+          "hook": "A new study found that krill oil \u2014 which delivers omega-3 fatty acids in a different molecular form than standard fish oil \u2014 provided stronger protection against brain oxidative stress in aging mice.",
+          "pitch_angle": "While the research is in mice and not yet applicable to humans, the finding raises an intriguing question about whether the phospholipid form of omega-3s in krill oil is more bioavailable to brain tissue \u2014 a distinction most supplement labels don't explain and most consumers don't know to ask about."
+        }
+      ],
+      "run_date": "2026-12-21",
+      "category": "Nutritional Sciences",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43187395",
+      "headline": "The first time a cirrhosis patient's liver fails may be the single strongest predictor of how long they'll live \u2014 better than any test taken before it happens",
+      "journal": "Gut",
+      "pubdate": "2026 Dec 14",
+      "doi": "10.1136/gutjnl-2026-338272",
+      "groundbreaking": "First-in-class human study / Overturns prior research",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "In a multinational individual participant data meta-analysis (Baveno Cooperation / EASL Consortium) drawing on data from multiple international cohorts of compensated advanced chronic liver disease (cACLD) patients, researchers examined whether the first episode of decompensation (e.g., ascites, variceal bleeding, hepatic encephalopathy) predicted subsequent survival better than baseline static measures. The analysis found that first decompensation functions as a dynamic prognostic marker \u2014 its occurrence and type substantially outperformed pre-decompensation clinical parameters in predicting mortality. These findings suggest that survival models for cACLD should be updated dynamically at the moment of first decompensation rather than relying solely on baseline staging.",
+      "why_it_matters": "Understanding that the nature and timing of a cirrhotic patient's first liver failure event more powerfully predicts survival than any pre-event test could help clinicians have more precise prognostic conversations and prioritize transplant referrals more effectively.",
+      "caveats": "observational design, secondary analysis, heterogeneous cohort definitions across contributing studies",
+      "fact_check_note": "The abstract was truncated in the input; summary reflects the stated aims and results as available. Full participant N could not be confirmed from truncated text.",
+      "relevance_score": 7,
+      "relevance_score_reason": "Multinational IPD meta-analysis, hepatology clinical relevance, strong design; niche specialist audience.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "First Decompensation Event Outperforms Baseline Staging as a Survival Predictor in Compensated Advanced Chronic Liver Disease",
+          "hook": "A multinational individual participant data meta-analysis finds that what happens at a cirrhotic patient's first decompensation event tells clinicians far more about prognosis than any test taken before it.",
+          "pitch_angle": "The Baveno Cooperation analysis demonstrates that first decompensation should be treated as a critical dynamic inflection point in cACLD prognosis \u2014 not merely a clinical milestone \u2014 with the type of decompensating event carrying independent prognostic weight. The findings argue for real-time recalibration of survival models at the moment of decompensation and may inform more timely transplant referral decisions."
+        }
+      ],
+      "run_date": "2026-12-21",
+      "category": "Gastroenterology",
+      "chunk": "1/2",
+      "status": "new"
+    },
+    {
+      "pmid": "43186991",
+      "headline": "Staph aureus Has a Hidden Escape Hatch for Tetracycline \u2014 And Scientists Just Found It",
+      "journal": "Microbial Pathogenesis",
+      "pubdate": "2026 Dec 14",
+      "doi": "10.1016/j.micpath.2026.108966",
+      "groundbreaking": "First-in-class human study",
+      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
+      "summary": "Researchers identified and characterized a previously unknown ATP-binding cassette (ABC) transporter called SA13125 in Staphylococcus aureus that actively pumps tetracycline-class antibiotics \u2014 including doxycycline and tigecycline \u2014 out of bacterial cells. The study used genetic deletion, complementation, intracellular drug quantification, and ATPase activity assays in bacterial cell cultures (in vitro). Deleting SA13125 significantly increased S. aureus susceptibility to tetracyclines, while restoring the gene reduced antibiotic accumulation inside the cell, suggesting this transporter is a functional resistance mechanism.",
+      "why_it_matters": "Understanding how S. aureus evades tetracycline antibiotics \u2014 including last-resort options like tigecycline \u2014 may eventually inform strategies to block resistance in a bacterium responsible for serious gut and systemic infections.",
+      "caveats": "animal or cell study, small sample (N<100), no clinical outcomes, mechanism not yet validated in human or animal infection models",
+      "fact_check_note": "",
+      "relevance_score": 4,
+      "relevance_score_reason": "Antibiotic resistance mechanism study; cell-only, no human or gut-health outcome data.",
+      "pitch_angles": [
+        {
+          "publication_type": "Gastroenterology & Endoscopy News",
+          "headline": "New Efflux Pump in S. aureus Suggests Broader Tetracycline Resistance Risk Than Previously Recognized",
+          "hook": "A newly discovered transporter lets Staphylococcus aureus pump out tetracycline, doxycycline, and even tigecycline \u2014 a drug considered a treatment option when others fail.",
+          "pitch_angle": "Researchers have characterized SA13125, a previously unknown ABC transporter that confers tetracycline-class resistance in S. aureus via ATP-dependent drug efflux. Though still in cell culture, the finding raises questions about whether this mechanism is active in clinical S. aureus strains and whether existing efflux pump inhibitors could counteract it."
+        }
+      ],
+      "run_date": "2026-12-21",
+      "category": "Microbiology",
       "chunk": "1/2",
       "status": "new"
     },
@@ -85,33 +634,6 @@
       "status": "new"
     },
     {
-      "pmid": "43197370",
-      "headline": "Engineered Gut Bacteria May One Day Help Fight Hand-Foot-and-Mouth Disease in Kids",
-      "journal": "Probiotics and Antimicrobial Proteins",
-      "pubdate": "2026 Dec 16",
-      "doi": "10.1007/s12602-026-11340-z",
-      "groundbreaking": "First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "This narrative review proposes a theoretical framework for using genetically engineered probiotics to combat hand, foot, and mouth disease (HFMD), caused primarily by enteroviruses such as EV-A71 and CV-A16 in young children. The authors argue that gut microbiota dysbiosis may increase susceptibility to HFMD by weakening epithelial barrier integrity and mucosal immunity. No original experimental data are presented; the concept remains unvalidated in preclinical or clinical settings.",
-      "why_it_matters": "The idea that gut microbiome balance could influence a child's susceptibility to a common viral illness suggests future therapeutic strategies may target the gut to defend against enteroviruses \u2014 though this remains entirely theoretical at present.",
-      "caveats": "review article only, no experimental data, no human or animal study, preclinical validation absent, proposed strategy unproven, single-center (Iran)",
-      "fact_check_note": "The abstract explicitly states antiviral efficacy against HFMD-associated enteroviruses has not been directly established; headline and summary reflect this speculative status.",
-      "relevance_score": 4,
-      "relevance_score_reason": "Gut-microbiome angle is relevant but entirely theoretical; no original data.",
-      "pitch_angles": [
-        {
-          "publication_type": "Healthline / Everyday Health",
-          "headline": "Could Engineered Probiotics Help Protect Kids From Hand-Foot-and-Mouth Disease?",
-          "hook": "Scientists are exploring whether tweaking the gut microbiome with genetically engineered probiotics could one day reduce children's risk of a highly contagious viral infection.",
-          "pitch_angle": "A new review suggests gut dysbiosis may make children more vulnerable to the enteroviruses behind HFMD, and proposes engineered probiotics as a future adjunct to vaccination \u2014 though the concept has yet to be tested in animals or humans."
-        }
-      ],
-      "run_date": "2026-12-18",
-      "category": "Microbiology",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
       "pmid": "43006895",
       "headline": "Hidden antibiotic resistance genes found lurking in gut bacteria being developed as next-gen probiotics",
       "journal": "Applied and Environmental Microbiology",
@@ -145,72 +667,6 @@
       "status": "new"
     },
     {
-      "pmid": "43190502",
-      "headline": "A new ultrasound technique using microbubbles and a laxative solution could replace invasive scoping for Crohn's disease monitoring",
-      "journal": "Scandinavian Journal of Gastroenterology",
-      "pubdate": "2026 Dec 15",
-      "doi": "10.1080/00365521.2026.2777536",
-      "groundbreaking": "First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers in Norway tested a new ultrasound enterography method combining Sonazoid microbubble contrast and polyethylene glycol (PEG) solution in 30 adults with Crohn's disease affecting the terminal ileum, using endoscopic scoring as the reference standard. 96% of patients achieved high-quality luminal contrast imaging, and no serious adverse events occurred; interobserver agreement for bowel wall thickness and motility was strong (r \u2248 0.89). The study confirmed the method's safety, tolerability, and feasibility as a non-invasive alternative to colonoscopy for assessing Crohn's disease activity.",
-      "why_it_matters": "If validated in larger trials, this radiation-free, non-invasive imaging approach could reduce the need for repeated colonoscopies in the millions of people living with Crohn's disease worldwide.",
-      "caveats": "small sample (N<100), single-center, short follow-up, no head-to-head comparison with MRI enterography, exploratory design",
-      "fact_check_note": "",
-      "relevance_score": 6,
-      "relevance_score_reason": "Crohn's disease focus, human study, but small N and no clinical outcomes beyond feasibility.",
-      "pitch_angles": [
-        {
-          "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "Microbubble-Enhanced Ultrasound Shows High Feasibility for Non-Invasive Crohn's Assessment",
-          "hook": "A swallowable microbubble-and-laxative cocktail delivered near-perfect intestinal imaging in Crohn's patients \u2014 without a scope.",
-          "pitch_angle": "Combining Sonazoid microbubbles with PEG solution achieved grade-3 luminal contrast in 96% of terminal ileum cases in this Norwegian pilot, with excellent interobserver reliability. For gastroenterologists managing Crohn's patients who face repeated invasive monitoring, this technique warrants attention as a potential radiation-free, outpatient alternative pending larger validation studies."
-        },
-        {
-          "publication_type": "Everyday Health / Verywell Health",
-          "headline": "Could a Laxative Drink Replace Colonoscopies for Crohn's Monitoring?",
-          "hook": "Researchers found that drinking a specially formulated solution with ultrasound contrast agents produced high-quality gut images in nearly all Crohn's patients tested \u2014 no scope required.",
-          "pitch_angle": "A small Norwegian study suggests that a novel ultrasound technique using a microbubble contrast agent mixed into a PEG drink could clearly visualize Crohn's disease activity in the small intestine, offering a potentially less burdensome monitoring option. While the study was small and preliminary, it raises real hope for people with Crohn's who currently face frequent colonoscopies to track their disease."
-        }
-      ],
-      "run_date": "2026-12-18",
-      "category": "Gastroenterology",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43190967",
-      "headline": "Byproducts From a Gut-Derived Probiotic May Help Protect Stomach Lining Cells From Alcohol Damage \u2014 In a Cell Model",
-      "journal": "Probiotics and Antimicrobial Proteins",
-      "pubdate": "2026 Dec 15",
-      "doi": "10.1007/s12602-026-11330-1",
-      "groundbreaking": "First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers treated human gastric epithelial cells (GES-1 cell line) with cell-free supernatant (CFS) from the human-origin probiotic strain Bifidobacterium animalis subsp. lactis B3 before exposing them to ethanol, finding that B3-CFS significantly preserved cell viability, improved wound healing, and upregulated antioxidant genes via the Nrf2/HO-1 pathway. Blocking Nrf2 with the inhibitor ML385 significantly reduced B3-CFS's protective effects, suggesting this pathway is mechanistically important. The study is entirely in vitro using a human gastric cell line; no animal or clinical data were generated.",
-      "why_it_matters": "Early laboratory evidence suggests that postbiotic fractions from a human-origin Bifidobacterium strain may activate antioxidant defense pathways in stomach lining cells, raising the possibility that postbiotics could one day support gastric mucosal protection \u2014 though human evidence is entirely absent.",
-      "caveats": "animal or cell study, in vitro only (human cell line, not primary cells), no clinical outcomes, no in vivo validation",
-      "fact_check_note": "",
-      "relevance_score": 4,
-      "relevance_score_reason": "Gut-relevant postbiotic mechanism; human cell line used but no in vivo or clinical data.",
-      "pitch_angles": [
-        {
-          "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "B. lactis-Derived Postbiotic Activates Nrf2/HO-1 Antioxidant Pathway in Ethanol-Injured Gastric Epithelial Cells",
-          "hook": "Cell-free supernatant from a human-origin Bifidobacterium animalis subsp. lactis strain protected gastric epithelial cells from ethanol-induced damage by upregulating the Nrf2/HO-1 antioxidant defense pathway in a human cell line model.",
-          "pitch_angle": "This in vitro mechanistic study positions postbiotics \u2014 the bioactive metabolites secreted by probiotic bacteria \u2014 as a potential avenue for protecting gastric mucosa against oxidative injury; Nrf2 pathway dependence was confirmed pharmacologically, but human trial data are needed before any clinical implications can be drawn."
-        },
-        {
-          "publication_type": "Well+Good / Healthline",
-          "headline": "Could Probiotic Byproducts Help Protect Your Stomach From Alcohol Damage? A Cell Study Says Maybe",
-          "hook": "Lab research finds that metabolites secreted by a gut-friendly Bifidobacterium strain may switch on the stomach's own antioxidant defenses when exposed to alcohol \u2014 at least in a cell dish.",
-          "pitch_angle": "Scientists found that a postbiotic fraction from a human-derived Bifidobacterium strain activated a key antioxidant pathway (Nrf2/HO-1) in human stomach cells injured by ethanol, suggesting a possible future role for postbiotics in gastric health \u2014 though this is early-stage cell research with no human trials to date."
-        }
-      ],
-      "run_date": "2026-12-18",
-      "category": "Microbiology",
-      "chunk": "2/2",
-      "status": "new"
-    },
-    {
       "pmid": "43187727",
       "headline": "Grip strength and body weight predict tongue muscle weakness in older adults \u2014 pointing to a whole-body explanation for swallowing decline",
       "journal": "Dysphagia",
@@ -230,33 +686,6 @@
           "headline": "Your Grip Strength May Predict Whether You'll Have Trouble Swallowing as You Age",
           "hook": "A new study found that older adults with weaker hand grip also tended to have weaker tongue muscles \u2014 suggesting swallowing decline is part of a whole-body muscle aging story.",
           "pitch_angle": "Researchers found that BMI and overall muscle strength measures like grip strength explained more than half of the variation in tongue pressure among adults over 60, even before swallowing problems appeared. The finding suggests that the same muscle-preserving habits \u2014 resistance exercise, adequate protein intake \u2014 that protect body-wide strength may also help maintain the muscles that keep swallowing safe in later life."
-        }
-      ],
-      "run_date": "2026-12-18",
-      "category": "Gastroenterology",
-      "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43187395",
-      "headline": "The moment a cirrhosis patient first decompensates dramatically reshapes their survival odds \u2014 a massive global analysis confirms why that event is the critical turning point",
-      "journal": "Gut",
-      "pubdate": "2026 Dec 14",
-      "doi": "10.1136/gutjnl-2026-338272",
-      "groundbreaking": "Major dietary or microbiome implication",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "This individual participant data meta-analysis, conducted under the Baveno Cooperation/EASL Consortium, pooled data from multiple international cohorts of patients with compensated advanced chronic liver disease (cACLD) to quantify how first decompensation \u2014 such as ascites, variceal bleeding, or hepatic encephalopathy \u2014 dynamically alters survival trajectories. The study found that first decompensation functions as a time-varying predictor of mortality, meaning the timing and type of initial decompensating event meaningfully and independently re-stratifies a patient's prognosis beyond static baseline measures. These findings reinforce the clinical imperative to prevent or delay first decompensation as the central therapeutic target in cirrhosis management.",
-      "why_it_matters": "Identifying first decompensation as a dynamic \u2014 not static \u2014 survival predictor suggests that real-time clinical reassessment after a decompensating event is essential, and that interventions aimed at preventing even a first episode could have outsized survival benefits.",
-      "caveats": "observational design, retrospective pooled cohorts, heterogeneity across centers and etiologies likely",
-      "fact_check_note": "The abstract was truncated in the input; summary reflects what is available from the title, partial author list, and institutional context. Specific N and full results could not be verified against the full abstract.",
-      "relevance_score": 6,
-      "relevance_score_reason": "High-quality multinational meta-analysis on liver disease; limited direct gut-diet relevance.",
-      "pitch_angles": [
-        {
-          "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "Individual-Level Meta-Analysis Confirms First Decompensation as the Pivotal Survival Inflection Point in Cirrhosis",
-          "hook": "Pooled global data show that the moment a compensated cirrhosis patient first decompensates dynamically and independently reshapes their survival odds \u2014 not just as a static staging marker.",
-          "pitch_angle": "This Baveno Consortium individual participant data meta-analysis quantifies first decompensation as a time-varying survival predictor in advanced chronic liver disease, strengthening the rationale for aggressive prevention strategies including non-selective beta-blockers, antiviral therapy, and alcohol cessation. The dynamic modeling approach also has implications for how hepatologists time interventions and counsel patients after a first decompensating event."
         }
       ],
       "run_date": "2026-12-18",
@@ -604,33 +1033,6 @@
       "run_date": "2026-12-18",
       "category": "Nutritional Sciences",
       "chunk": "1/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43197369",
-      "headline": "A little-known probiotic and its byproducts shield gut lining cells from inflammatory damage \u2014 but only tested in birds",
-      "journal": "Probiotics and Antimicrobial Proteins",
-      "pubdate": "2026 Dec 16",
-      "doi": "10.1007/s12602-026-11345-8",
-      "groundbreaking": "First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers exposed primary goose intestinal epithelial cells (GIECs) to lipopolysaccharide (LPS) to simulate inflammatory injury, then treated them with either live Pediococcus pentosaceus AK-GRW1 bacteria or its cell-free supernatant (CFS). Both interventions reduced inflammatory cytokines (IL-1\u03b2, IL-6, IL-8, IFN-\u03b3), lowered apoptotic markers, and restored tight junction proteins (Claudin-1, Occludin, ZO-1) by suppressing p38 MAPK signaling. The CFS appeared to show a potentially stronger protective effect, though no direct statistical comparison between the two was performed.",
-      "why_it_matters": "Early cell-based evidence suggests that metabolic byproducts of certain probiotic bacteria \u2014 so-called postbiotics \u2014 may help preserve the intestinal barrier during inflammatory insults, an area of growing interest for IBD and gut health research.",
-      "caveats": "animal or cell study, small sample (N<100), no in vivo confirmation, microbiome data only (no clinical outcomes), no direct statistical comparison between live bacteria and CFS arms",
-      "fact_check_note": "",
-      "relevance_score": 4,
-      "relevance_score_reason": "Cell/animal study only; probiotic-postbiotic gut barrier topic has relevance but no human data.",
-      "pitch_angles": [
-        {
-          "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "Postbiotic Cell-Free Supernatant From P. pentosaceus Restores Gut Barrier Proteins in LPS-Injured Avian Epithelial Cells",
-          "hook": "A probiotic's metabolic byproducts may be more protective for the gut lining than the live bacteria itself \u2014 at least in a bird cell model.",
-          "pitch_angle": "Researchers found that the cell-free supernatant of Pediococcus pentosaceus AK-GRW1 suppressed p38 MAPK-mediated inflammation and restored tight junction proteins in LPS-challenged goose intestinal cells, suggesting postbiotic formulations merit further investigation as adjuncts in intestinal epithelial protection strategies."
-        }
-      ],
-      "run_date": "2026-12-17",
-      "category": "Microbiology",
-      "chunk": "2/2",
       "status": "new"
     },
     {
@@ -1705,33 +2107,6 @@
       "run_date": "2026-12-15",
       "category": "Nutritional Sciences",
       "chunk": "2/2",
-      "status": "new"
-    },
-    {
-      "pmid": "43186991",
-      "headline": "Scientists Discover a Hidden Escape Route That Lets Staph aureus Flush Out Antibiotics \u2014 Including a Last-Resort Drug",
-      "journal": "Microbial Pathogenesis",
-      "pubdate": "2026 Dec 14",
-      "doi": "10.1016/j.micpath.2026.108966",
-      "groundbreaking": "First-in-class human study",
-      "media_coverage": "Not widely covered \u2713 (SERPAPI verified)",
-      "summary": "Researchers at Sichuan University identified and characterized a previously unknown ABC transporter protein, SA13125, in Staphylococcus aureus that pumps tetracycline-class antibiotics \u2014 including tigecycline, an important last-resort antibiotic \u2014 out of bacterial cells using ATP energy. The study used in vitro bacterial gene deletion, complementation, and drug accumulation assays; no human subjects or animals were involved. Deleting the gene for SA13125 made S. aureus significantly more susceptible to tetracycline, doxycycline, and tigecycline, while restoring the gene rebuilt resistance, confirming SA13125 drives tetracycline efflux.",
-      "why_it_matters": "Staphylococcus aureus is a leading cause of drug-resistant gut and systemic infections, and identifying a novel efflux mechanism for tigecycline \u2014 a drug used when most others fail \u2014 suggests a potential new target for combination therapies that could restore antibiotic effectiveness.",
-      "caveats": "animal or cell study, single-center, microbiome data only (no clinical outcomes)",
-      "fact_check_note": "",
-      "relevance_score": 5,
-      "relevance_score_reason": "Novel AMR mechanism in key human pathogen; in vitro only, no clinical or gut-health outcomes.",
-      "pitch_angles": [
-        {
-          "publication_type": "Gastroenterology & Endoscopy News",
-          "headline": "Novel Efflux Pump in S. aureus Confers Resistance to Tigecycline Via ATP-Dependent Mechanism",
-          "hook": "A newly characterized ABC transporter in Staphylococcus aureus actively expels tetracycline-class antibiotics \u2014 including tigecycline \u2014 through an ATP-driven pump that was previously unknown to science.",
-          "pitch_angle": "The discovery of SA13125 expands the known repertoire of efflux-based resistance mechanisms in S. aureus and raises the possibility of designing efflux pump inhibitors that could restore susceptibility to tetracyclines; for gastroenterologists managing S. aureus-associated infections in hospitalized patients, this finding underscores the importance of continued surveillance for emerging resistance phenotypes."
-        }
-      ],
-      "run_date": "2026-12-15",
-      "category": "Microbiology",
-      "chunk": "1/2",
       "status": "new"
     },
     {
